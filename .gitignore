@@ -1,0 +1,25 @@
+# macOS System Dependencies
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Env
+.predateursvenv/
+venv/
+env/
+ENV/
+
+# Python Caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Notebooks
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Folders 
+cours/
